@@ -29,11 +29,12 @@
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png">
   <link rel="preload" as="image" href="./assets/study-background.webp" fetchpriority="high">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./language.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2">
+  <script src="./language.js?v=2" defer></script>
   <script src="./gallery.js" defer></script>
   <script src="./features.js" defer></script>
   <script src="./crypto.js" defer></script>
+  <script src="./privacy.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">К содержимому</a>
@@ -174,7 +175,51 @@
     <button type="button" id="crypto-copy">Скопировать адрес</button>
     <p class="crypto-status" id="crypto-status" role="status" aria-live="polite"></p>
   </dialog>
-  <footer class="footer wrap"><a class="brand" href="#">akaio<span>.</span></a><div class="footer-social">
+  <dialog class="privacy-dialog" id="privacy-dialog" aria-labelledby="privacy-title-ru">
+    <div class="privacy-header">
+      <span class="support-number" id="privacy-eyebrow">ДОКУМЕНТЫ</span>
+      <div class="privacy-actions">
+        <div class="privacy-lang" role="group" aria-label="Язык документа / Document language">
+          <button type="button" data-lang="ru" aria-pressed="true">Русский</button>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+        </div>
+        <form method="dialog"><button class="privacy-close" type="submit" aria-label="Закрыть">×</button></form>
+      </div>
+    </div>
+    <div class="privacy-body" id="privacy-body" tabindex="0">
+      <article class="privacy-content" id="privacy-content-ru" lang="ru">
+        <h2 id="privacy-title-ru">Политика конфиденциальности и условия использования</h2>
+        <p class="privacy-meta"><strong>AkaioBible для Android</strong><br>Дата обновления: 21 декабря 2026 года</p>
+        <h3>1. Политика конфиденциальности</h3>
+        <p>Разработчики не собирают, не получают, не хранят, не продают и не передают персональные данные через AkaioBible. Мы не отслеживаем, что вы читаете или ищете. Приложение не даёт нам доступа к вашей библиотеке, заметкам, закладкам, настройкам или API-ключам.</p>
+        <p>Чтение и поиск работают без интернета. Приложение хранит данные на вашем устройстве. Удалить локальные данные приложения можно в настройках Android. Файлы, сохранённые вне приложения, в том числе экспортированные данные и облачные резервные копии, нужно удалять отдельно.</p>
+        <p>При ИИ-переводе приложение отправляет выбранному вами сервису текст для перевода и данные, необходимые для авторизации запроса. При облачной синхронизации или резервном копировании выбранное вами хранилище получает соответствующие файлы. В зависимости от настроек устройства Android также может создавать резервные копии данных приложения. Эти сервисы обрабатывают данные по собственным правилам конфиденциальности, а не по нашему поручению.</p>
+        <p>Мы можем обновлять политику при добавлении новых функций или изменении порядка обработки данных. Редакция для вашей версии приложения доступна в общих настройках. После обновления приложения сверяйтесь с датой в начале документа.</p>
+        <h3>2. Условия использования (Пользовательское соглашение)</h3>
+        <p>Используя AkaioBible, вы соглашаетесь соблюдать закон и уважать права авторов и издателей. Загружайте, копируйте и передавайте только те материалы, на использование которых у вас есть право. Возможность открыть модуль в приложении не даёт права его распространять.</p>
+        <p>Вы сами выбираете модули и сервисы. Храните API-ключи и резервные копии в безопасном месте. У сторонних сервисов могут быть свои условия и тарифы.</p>
+        <h3>3. Отказ от ответственности</h3>
+        <p>Разработчики не могут проверить, откуда вы получили каждый модуль, а также подтвердить его подлинность, точность, безопасность и законность распространения. Мы не выражаем одобрения загруженных пользователями материалов. Выбирайте проверенные источники и сверяйте важные отрывки и ИИ-переводы с оригиналом.</p>
+        <p>Приложение предоставляется «как есть». В пределах, допускаемых законом, разработчики не несут ответственности за содержание загруженных пользователями модулей и ущерб, вызванный их использованием. Эти условия не ограничивают права и не исключают ответственность, если такое ограничение или исключение запрещено законом.</p>
+      </article>
+      <article class="privacy-content" id="privacy-content-en" lang="en" hidden>
+        <h2 id="privacy-title-en">Privacy Policy and Terms of Use</h2>
+        <p class="privacy-meta"><strong>AkaioBible for Android</strong><br>Last updated: 21 December 2026</p>
+        <h3>1. Privacy Policy</h3>
+        <p>The developers do not collect, receive, store, sell or share personal information through AkaioBible. We do not track what you read or search for. The app does not give us access to your library, notes, bookmarks, settings or API keys.</p>
+        <p>Reading and search work offline. The app stores your data on your device. You can clear the app’s local data in Android settings. Files saved outside the app, including exports and cloud backups, must be deleted separately.</p>
+        <p>If you use AI translation, the app sends the text for translation and the credentials needed for the request to the provider you choose. If you enable cloud sync or backup, your selected storage service receives the files you sync or back up. Android may also back up app data depending on your device settings. These services handle data under their own privacy policies, not on our behalf.</p>
+        <p>We may update this policy as we add features or change how the app handles data. The version included with your app is available in General Settings. Check the date above after updates.</p>
+        <h3>2. Terms of Use (User Agreement)</h3>
+        <p>By using AkaioBible, you agree to use it lawfully and respect the rights of authors and publishers. Only import, copy or share material you have permission to use. Opening a module in the app does not give you the right to redistribute it.</p>
+        <p>You choose which modules and services to use. Keep your API keys and backups secure. Third-party services may have their own terms and fees.</p>
+        <h3>3. Disclaimer</h3>
+        <p>The developers cannot verify where you obtained each module or whether its contents are authentic, accurate, safe or lawfully distributed. We do not endorse user-imported materials. Use trusted sources and verify important passages and AI translations against the original text.</p>
+        <p>The app is provided as is. To the extent permitted by law, the developers are not liable for the content of user-imported modules or for loss or damage caused by their use. Nothing in these terms limits rights or liability that cannot be excluded by law.</p>
+      </article>
+    </div>
+  </dialog>
+  <footer class="footer wrap"><a class="brand" href="#">akaio<span>.</span></a><a class="footer-legal" id="privacy-open" href="#privacy" aria-haspopup="dialog" aria-controls="privacy-dialog">Политика конфиденциальности и условия использования</a><div class="footer-social">
     <a class="social-icon" href="https://t.me/akaio_bible" target="_blank" rel="noopener noreferrer" aria-label="Telegram (откроется в новой вкладке)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.94 4.64 18.77 19.6c-.24 1.06-.87 1.32-1.76.82l-4.84-3.57-2.34 2.25c-.26.26-.48.48-.98.48l.35-4.94 8.99-8.12c.39-.35-.08-.55-.6-.2L7.16 13.31l-4.8-1.5c-1.04-.33-1.06-1.04.22-1.54L21.35 3c.87-.32 1.63.2 1.35 1.64z"/></svg></a>
   </div></footer>
 </body>

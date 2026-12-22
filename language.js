@@ -53,7 +53,8 @@ const translations = {
   ".closing h2": "“In regard to this Great Book, I have but to say, it is the best gift God has given to man. All the good the Saviour gave to the world was communicated through this book.”",
   ".closing-author": "Abraham Lincoln",
   "#scene-title": "AKAIO in a space for study",
-  "#scene-description": "A warm study with books and a laptop. The laptop screen displays an original screenshot of the Bible window in AKAIO."
+  "#scene-description": "A warm study with books and a laptop. The laptop screen displays an original screenshot of the Bible window in AKAIO.",
+  "#privacy-open": "Privacy Policy and Terms of Use"
 };
 
 [

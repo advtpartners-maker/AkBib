@@ -24,7 +24,7 @@ const translations = {
   "#release-1-12-45 .release-download": 'Download for Windows <span aria-hidden="true">↓</span>',
   "#release-1-12-45 .download-size": "ZIP archive / 1.91 GB",
   "#release-1-12-45 h3": "Update",
-  "#release-1-12-45 h3 + p": "This version improves the stability and usability of the application: discovered bugs have been fixed, consistency of core features and data handling have been improved, and reliability when working with user data has been enhanced.",
+  "#release-1-12-45 h3 + p": "Fixed discovered bugs and improved core features.",
   "#requirements-title": 'System requirements and setup <span aria-hidden="true">+</span>',
   "#download-os-label": "Operating system",
   "#download-ram-label": "RAM",

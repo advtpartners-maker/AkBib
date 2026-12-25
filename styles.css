@@ -161,7 +161,7 @@ h3 { font-weight: 500; font-size: 20px; line-height: 1.5; margin: 24px 0 12px; l
 .release-download:hover { border-color: #cf985e; background: #634429; }
 .release-download:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .release-download span { margin-left: 10px; }
-.release-meta time { margin-left: auto; color: #a9947b; font-size: 9px; }
+.release-meta time { color: #a9947b; font-size: 12px; }
 .badge { border: 1px solid #81582f; border-radius: 3px; padding: 3px 7px; color: var(--orange); background: #e9a2580a; font-size: 11px; letter-spacing: .6px; }
 .archive-label { color: #9c876d; font-size: 8px; }
 .release h3 { font-size: 24px; margin-top: 19px; }
@@ -337,7 +337,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .releases { gap: 32px; padding-top: 0; }
   .release { padding-left: 20px; }
   .release-meta { gap: 10px; font-size: 14px; }
-  .release-meta time { font-size: 8px; }
+  .release-meta time { font-size: 11px; }
   .release h3 { font-size: 22px; }
   .closing { padding-block: 40px; }
   .closing h2 { font-size: 30px; }
